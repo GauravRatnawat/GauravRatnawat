@@ -1,5 +1,9 @@
 <div align="center">
-  <img src="header.svg" alt="Gaurav Ratnawat — Ledger of Work" width="100%" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="header-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="header.svg" />
+    <img alt="Gaurav Ratnawat — Ledger of Work" src="header.svg" width="100%" />
+  </picture>
 </div>
 
 Lead Engineer in Berlin. Ten-plus years building event-driven platforms for banking and financial crime prevention — Kafka pipelines, Kotlin and Java services, systems that stay up and numbers that reconcile.
@@ -12,7 +16,7 @@ Full record lives at [gauravratnawat.com](https://gauravratnawat.com).
 
 ### Proof
 
-| | |
+| Ledger | Proof |
 | --- | --- |
 | Platform at scale | 500M+ transactions a month · 99.99% uptime |
 | Build over buy | Dealer Locator service replaced a $1M+ vendor renewal |
