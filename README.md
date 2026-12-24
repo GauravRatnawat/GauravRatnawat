@@ -1,54 +1,42 @@
 <div align="center">
-
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1200&color=B3402A&width=560&lines=Lead+Engineer+in+Berlin;Kafka%2C+Kotlin%2FJava%2C+distributed+systems;Daytime+engineer%2C+part-time+entrepreneur%2C+full-time+dad;Building+agents+that+journal%2C+review%2C+and+ship)](https://github.com/GauravRatnawat)
-
+  <img src="header.svg" alt="Gaurav Ratnawat — Ledger of Work" width="100%" />
 </div>
 
-Lead Engineer in Berlin. 10+ years building event-driven backend platforms for banking and financial crime prevention: Kafka pipelines, Kotlin/Java services, systems that stay up and numbers that reconcile.
+Lead Engineer in Berlin. Ten-plus years building event-driven platforms for banking and financial crime prevention — Kafka pipelines, Kotlin and Java services, systems that stay up and numbers that reconcile.
 
-Day job: lead teams of 6-10, own platforms end to end, mentor engineers, sit in the rooms where architecture meets compliance.
-Side quest: AI coding agents, journals that remember, tools that make agents cheaper and safer to run.
+Daytime engineer. Part-time entrepreneur. Full-time dad.
 
-Proof, not promises: [full ledger of work at gauravratnawat.com](https://gauravratnawat.com)
+Full record lives at [gauravratnawat.com](https://gauravratnawat.com).
 
-## Stack
+---
 
-<p>
-  <img src="https://skillicons.dev/icons?i=kotlin,java,kafka,spring,docker,kubernetes,postgres,python,typescript,go,aws,githubactions&perline=12" alt="Stack" />
-</p>
+### Proof
 
-## Featured builds
+| | |
+| --- | --- |
+| Platform at scale | 500M+ transactions a month · 99.99% uptime |
+| Build over buy | Dealer Locator service replaced a $1M+ vendor renewal |
+| Teams led | 6–10 engineers · 4–6 direct reports |
+| People grown | 20+ mentored · 50+ interviews taken |
+| Day job now | Case platform, ML scoring and shared services for regulated banks |
 
-<table>
-  <tr>
-    <td><a href="https://github.com/GauravRatnawat/journal-recorder-agent"><img src="https://github-readme-stats.vercel.app/api/pin/?username=GauravRatnawat&repo=journal-recorder-agent" alt="journal-recorder-agent" /></a></td>
-    <td><a href="https://github.com/GauravRatnawat/adr2skill"><img src="https://github-readme-stats.vercel.app/api/pin/?username=GauravRatnawat&repo=adr2skill" alt="adr2skill" /></a></td>
-  </tr>
-  <tr>
-    <td><a href="https://github.com/GauravRatnawat/agent-keypad"><img src="https://github-readme-stats.vercel.app/api/pin/?username=GauravRatnawat&repo=agent-keypad" alt="agent-keypad" /></a></td>
-    <td><a href="https://github.com/GauravRatnawat/murmur"><img src="https://github-readme-stats.vercel.app/api/pin/?username=GauravRatnawat&repo=murmur" alt="murmur" /></a></td>
-  </tr>
-  <tr>
-    <td><a href="https://github.com/GauravRatnawat/claudetop"><img src="https://github-readme-stats.vercel.app/api/pin/?username=GauravRatnawat&repo=claudetop" alt="claudetop" /></a></td>
-    <td><a href="https://github.com/GauravRatnawat/neuralengine"><img src="https://github-readme-stats.vercel.app/api/pin/?username=GauravRatnawat&repo=neuralengine" alt="neuralengine" /></a></td>
-  </tr>
-</table>
+### Selected builds
 
-## GitHub in numbers
+| Project | What it does |
+| --- | --- |
+| [journal-recorder-agent](https://github.com/GauravRatnawat/journal-recorder-agent) | Every AI coding session becomes a rich, indexed journal entry |
+| [adr2skill](https://github.com/GauravRatnawat/adr2skill) | Turns architecture decisions into agent skills that actually fire |
+| [agent-keypad](https://github.com/GauravRatnawat/agent-keypad) | Physical keypad that answers AI agent prompts with one press |
+| [murmur](https://github.com/GauravRatnawat/murmur) | Local meeting notes: Whisper transcription, LLM summaries, no cloud |
+| [claudetop](https://github.com/GauravRatnawat/claudetop) | Terminal dashboard for Claude Code token usage and cost |
+| [neuralengine](https://github.com/GauravRatnawat/neuralengine) | Prompt diffing: side-by-side LLM output comparison |
 
-<table>
-  <tr>
-    <td><img src="https://github-readme-stats.vercel.app/api?username=GauravRatnawat&show_icons=true&theme=default" alt="GitHub stats" /></td>
-    <td><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=GauravRatnawat&layout=compact&theme=default" alt="Top languages" /></td>
-  </tr>
-</table>
+### Stack
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GauravRatnawat/GauravRatnawat/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/GauravRatnawat/GauravRatnawat/output/github-snake.svg" />
-  <img alt="github contribution snake" src="https://raw.githubusercontent.com/GauravRatnawat/GauravRatnawat/output/github-snake.svg" />
-</picture>
+`Kotlin` `Java` `Kafka` · `Quarkus` `Spring Boot` · `PostgreSQL` `MongoDB` `Redis`
+`Kubernetes` `Helm` `AWS` · `Python` `TypeScript` `Go`
+Agents: skills, plugins, MCP servers, evals, cost tooling.
 
-## Elsewhere
+---
 
-[Ledger of work](https://gauravratnawat.com) · [LinkedIn](https://www.linkedin.com/in/ratnawatgaurav) · [Site repo](https://github.com/GauravRatnawat/GauravRatnawat.github.io)
+[Ledger of work](https://gauravratnawat.com) · [LinkedIn](https://www.linkedin.com/in/ratnawatgaurav) · [Site source](https://github.com/GauravRatnawat/GauravRatnawat.github.io)
