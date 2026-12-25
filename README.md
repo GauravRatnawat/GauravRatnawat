@@ -14,16 +14,6 @@ Full record lives at [gauravratnawat.com](https://gauravratnawat.com).
 
 ---
 
-### Proof
-
-| Ledger | Proof |
-| --- | --- |
-| Platform at scale | 500M+ transactions a month · 99.99% uptime |
-| Build over buy | Dealer Locator service replaced a $1M+ vendor renewal |
-| Teams led | 6–10 engineers · 4–6 direct reports |
-| People grown | 20+ mentored · 50+ interviews taken |
-| Day job now | Case platform, ML scoring and shared services for regulated banks |
-
 ### Selected builds
 
 | Project | What it does |
